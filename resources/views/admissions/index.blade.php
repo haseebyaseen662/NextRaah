@@ -418,6 +418,10 @@
             <footer class="pb-4 pt-2 text-center text-xs text-muted-foreground">
                 NextRaah · dates sourced from official university admission pages · {{ $today->format('d M Y') }}<br class="sm:hidden">
                 <span class="hidden sm:inline">· </span>Cards without dates mean the official page hasn’t published any we could verify yet
+                <span class="mx-1">·</span>
+                <a href="{{ route('terms') }}" class="hover:text-foreground">Terms</a>
+                <span class="mx-1">·</span>
+                <a href="{{ route('privacy') }}" class="hover:text-foreground">Privacy</a>
             </footer>
         </main>
     </div>

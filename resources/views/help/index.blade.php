@@ -37,7 +37,12 @@
                 <x-ui.card-title>Need more help?</x-ui.card-title>
             </x-ui.card-header>
             <x-ui.card-content class="px-6 pb-6 text-sm text-muted-foreground">
-                Support contact is not wired yet. For now, verify important deadlines on the university’s official admissions page using the Source links in Dates and Announcement.
+                Email <a href="mailto:support@nextraah.com" class="font-medium text-primary hover:underline">support@nextraah.com</a>.
+                For legal details, see our
+                <a href="{{ route('terms') }}" class="font-medium text-primary hover:underline">Terms</a>
+                and
+                <a href="{{ route('privacy') }}" class="font-medium text-primary hover:underline">Privacy Policy</a>.
+                Always verify important deadlines on the university’s official admissions page using the Source links in Dates and Announcement.
             </x-ui.card-content>
         </x-ui.card>
     </section>

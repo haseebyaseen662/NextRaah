@@ -45,6 +45,13 @@
                         class="mt-1.5 w-full rounded-lg border border-input bg-background px-3 py-2.5 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
                 </div>
 
+                <p class="text-xs leading-relaxed text-muted-foreground">
+                    By creating an account, you agree to our
+                    <a href="{{ route('terms') }}" class="font-medium text-primary hover:underline" target="_blank" rel="noopener">Terms of Service</a>
+                    and
+                    <a href="{{ route('privacy') }}" class="font-medium text-primary hover:underline" target="_blank" rel="noopener">Privacy Policy</a>.
+                </p>
+
                 <x-ui.button type="submit" class="w-full">
                     <x-icon name="user-plus" /> Create account
                 </x-ui.button>

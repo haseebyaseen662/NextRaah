@@ -87,5 +87,16 @@
             </div>
         </div>
     </section>
+
+    <footer class="border-t border-border bg-background px-4 py-8 text-center text-xs text-muted-foreground sm:px-6">
+        <p>
+            <a href="{{ route('terms') }}" class="hover:text-foreground">Terms of Service</a>
+            <span class="mx-2">·</span>
+            <a href="{{ route('privacy') }}" class="hover:text-foreground">Privacy Policy</a>
+            <span class="mx-2">·</span>
+            <a href="mailto:support@nextraah.com" class="hover:text-foreground">support@nextraah.com</a>
+        </p>
+        <p class="mt-2">&copy; {{ now()->year }} NextRaah</p>
+    </footer>
 </body>
 </html>

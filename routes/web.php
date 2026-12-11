@@ -20,6 +20,9 @@ use Illuminate\Support\Facades\Route;
 
 Route::view('/', 'landing')->name('home');
 
+Route::view('/terms', 'legal.terms')->name('terms');
+Route::view('/privacy', 'legal.privacy')->name('privacy');
+
 Route::get('/admissions', [AdmissionDashboardController::class, 'index'])->name('admissions.index');
 
 Route::middleware('guest')->group(function () {
