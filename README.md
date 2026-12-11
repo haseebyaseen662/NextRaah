@@ -1,58 +1,112 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+<div align="center">  <img src="assets/hero.gif" alt="NextRaah — Your future. Within reach. Animated illustration of university admission, deadline and merit list alerts." width="100%" />NextRaah
+  Your Future. Within Reach.
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+  An education access platform designed to help Pakistani students discover, track and pursue higher education opportunities.
 
-## About Laravel
+  Overview · Features · How it works · Plans · Roadmap
+  <img src="assets/badges.svg" alt="EdTech · Pakistan · Official university sources · Mobile alerts" width="680" /></div>Overview
+One platform. More opportunities. Less uncertainty.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+University admissions can be overwhelming. Students applying to several institutions must keep track of different registration windows, entry tests, application deadlines and merit lists — often by revisiting multiple websites every day.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+NextRaah is designed to bring those updates together and deliver relevant notifications directly to students' mobile devices. Its broader ambition is to make higher education more accessible through information, application assistance and scholarship discovery.
+[!IMPORTANT]
+NextRaah is an independent education technology platform, not an official university admissions authority. Official university announcements remain the authoritative source for requirements, deadlines and decisions.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+Who is it for?
+Academic background	Students preparing for
+A Levels	Undergraduate admissions
+FSc Pre-Engineering	Engineering, computing and related programs
+FSc Pre-Medical	Medical, life sciences and eligible undergraduate programs
+ICS	Computing and eligible undergraduate programs
+ICom	Commerce, business and eligible undergraduate programs
 
-## Learning Laravel
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+Features
+<table>
+<tr>
+<td width="50%" valign="top">🎓 University tracking
+Follow your selected universities and receive relevant admission updates in one place.
+</td>
+<td width="50%" valign="top">🔔 Mobile notifications
+Receive alerts when relevant announcements are detected, without manually checking multiple websites.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">📅 Entry tests & deadlines
+Stay informed about registration windows, entry test schedules and application deadlines.
+</td>
+<td width="50%" valign="top">📋 Merit lists & announcements
+Keep up with merit list publications and other important university admission notices.
+</td>
+</tr>
+</table><details>
+<summary><b>Explore the intended university coverage</b></summary>
+NextRaah is designed for students considering institutions such as NUST, FAST-NUCES, IBA, PIEAS and LUMS. Actual coverage depends on supported universities and available official sources.
+Institution	Example information to follow
+NUST	NET registration, admission notices, merit updates
+FAST-NUCES	Admission schedules, entry test notices, merit updates
+IBA	Application windows, admission tests and announcements
+PIEAS	Entry test schedules and admission announcements
+LUMS	Application deadlines, test-related requirements and notices
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
-
-## Agentic Development
-
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
-
-```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
+Always confirm current admission requirements directly with the institution.
+</details>How it works
+<div align="center">
+  <img src="assets/flow.gif" alt="Animated conceptual flow: official university source, NextRaah monitoring, relevant student notification." width="100%" />
+</div>The intended experience is straightforward: choose universities, follow official announcements, and receive relevant alerts. NextRaah aims to deliver updates within minutes of detection where its monitoring and notification channels permit; actual delivery times may vary.
+<details>
+<summary><b>View the conceptual system flow</b></summary>```mermaid
+flowchart LR
+    A[Official university sources] --> B[Monitor announcements]
+    B --> C[Identify relevant updates]
+    C --> D[Match student preferences]
+    D --> E[Mobile notifications]
+    D --> F[Dashboard updates]
+    classDef brand fill:#ff6600,color:#ffffff,stroke:#a63e00,stroke-width:1px;
+    class B,C,D brand;
 ```
+This is a conceptual product flow, not a verified diagram of the current repository implementation.
+</details><details>
+<summary><b>Our information principles</b></summary>- Official sources first: Admission information is intended to originate from official university sources.
+- Relevance: Students receive updates related to the universities they follow.
+- Timeliness: The service prioritizes prompt detection and notification.
+- Transparency: Students should verify critical details at the originating university before applying.
+</details>Plans
+	Free	Premium
+Price	PKR 0	PKR 299
+University tracking	One university	All supported universities
+Admission announcements	Selected university	Supported universities
+Entry test updates	Selected university	Supported universities
+Deadline and merit updates	Selected university	Supported universities
+Mobile alerts	Included	Included
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
 
-## Contributing
+Pricing reflects the proposed product offering. The premium billing period and final plan terms are not specified here.
+Roadmap
+NextRaah is designed to grow beyond notifications. Its mission is to reduce information, guidance and financial-awareness barriers to higher education.
+Stage	Product direction	Scope
+01 · Initial product	Admission intelligence	University tracking, entry tests, deadlines, merit alerts
+02 · Planned	Application assistance	Guidance for filling and submitting admission applications
+03 · Planned	Scholarship discovery	Identify relevant scholarship and need-based financial aid opportunities
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
 
-## Code of Conduct
+<details>
+<summary><b>Why this roadmap matters</b></summary>Knowing when to apply is only the beginning. Students also need help understanding application requirements and finding ways to afford higher education. The long-term direction of NextRaah is to support more of that journey without changing its core mission.
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+Planned services are not represented as currently available, and no scholarship award or university admission is guaranteed.
+</details>Repository notes
+<details>
+<summary><b>Developer documentation & setup</b></summary>The installation steps, technology stack, environment variables, deployment instructions, API documentation and license should be documented based on the actual repository implementation. They are not specified here because they have not yet been verified against the source code.
 
-## Security Vulnerabilities
+The README's visuals are local assets in assets/. The animated GIFs are decorative product illustrations, not live screenshots or actual admission announcements.
+</details><div align="center">
+  <img src="assets/logo.png" alt="NextRaah" width="180" />  Talent is everywhere. Opportunity should be too.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+  Discover. Apply. Achieve.
 
-## License
+  <sub>Built around the ambitions of Pakistani students.</sub>
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+  Back to top
+</div>
