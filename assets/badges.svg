@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="42" viewBox="0 0 680 42" role="img" aria-label="EdTech, Pakistan, Official sources, Mobile alerts">
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">
+    <rect x="1" y="4" width="112" height="34" rx="17" fill="#ff6600"/><text x="57" y="25" fill="#fff">EDTECH</text>
+    <rect x="122" y="4" width="130" height="34" rx="17" fill="#18202b"/><text x="187" y="25" fill="#fff">PAKISTAN</text>
+    <rect x="261" y="4" width="210" height="34" rx="17" fill="#fff0e4" stroke="#ff6600"/><text x="366" y="25" fill="#9a3d00">OFFICIAL SOURCES</text>
+    <rect x="480" y="4" width="199" height="34" rx="17" fill="#18202b"/><text x="579.5" y="25" fill="#fff">MOBILE ALERTS</text>
+  </g>
+</svg>
